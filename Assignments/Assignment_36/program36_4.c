@@ -28,7 +28,11 @@ void InsertFirst(PPNODE Head,int iNo)
     }
 }
 int Maximum(PNODE Head)
-{
+{   
+    if(Head==NULL)
+    {
+        return -1;
+    }
     PNODE temp=NULL;
     temp=Head;
     int iMax=0;

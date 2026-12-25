@@ -28,10 +28,18 @@ void InsertFirst(PPNODE Head,int iNo)
     }
 }
 int Minimum(PNODE Head)
-{
+{   
+    if(Head==NULL)
+    {
+        return -1;
+    }
     PNODE temp=NULL;
     temp=Head;
     int iMin=0;
+    if(Head==NULL)
+    {
+        return -1;
+    }
     iMin=temp->data;
     while(temp!=NULL)
     {   
